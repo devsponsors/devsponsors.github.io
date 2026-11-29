@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T06:33:28.515614+00:00",
+  "updated_at": "2026-11-29T05:53:49.158556+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
@@ -25,7 +25,7 @@
       "name_fa": "ریک سانچز (Rick Sanchez)",
       "role_fa": "معمار ایجنت‌های خودمختار & اکوسیستم متن‌باز",
       "avatar_url": "https://avatars.githubusercontent.com/u/101627789?v=4",
-      "followers": 442,
+      "followers": 444,
       "public_repos": 337,
       "total_stars": 550,
       "activity_30d": {
@@ -49,13 +49,13 @@
       "name_fa": "محمد مهدی عزیزی (TheGreatAzizi)",
       "role_fa": "زیرساخت ابری، لینوکس و سلف‌هاستد",
       "avatar_url": "https://avatars.githubusercontent.com/u/121211931?v=4",
-      "followers": 406,
+      "followers": 407,
       "public_repos": 30,
-      "total_stars": 1190,
+      "total_stars": 1191,
       "activity_30d": {
-        "events_count": 64,
-        "commits_count": 37,
-        "pushes_count": 37
+        "events_count": 63,
+        "commits_count": 36,
+        "pushes_count": 36
       },
       "featured_repos": [
         "TheGreatAzizi/Secure-Pastebin-Self-Hosted",
@@ -72,9 +72,9 @@
       "public_repos": 12,
       "total_stars": 765,
       "activity_30d": {
-        "events_count": 19,
-        "commits_count": 5,
-        "pushes_count": 5
+        "events_count": 16,
+        "commits_count": 4,
+        "pushes_count": 4
       },
       "featured_repos": [
         "ZethRise/SpoofGUI",
@@ -93,7 +93,7 @@
       "public_repos": 10,
       "total_stars": 219,
       "activity_30d": {
-        "events_count": 6,
+        "events_count": 5,
         "commits_count": 0,
         "pushes_count": 0
       },
@@ -114,9 +114,9 @@
       "public_repos": 41,
       "total_stars": 433,
       "activity_30d": {
-        "events_count": 73,
-        "commits_count": 24,
-        "pushes_count": 24
+        "events_count": 80,
+        "commits_count": 28,
+        "pushes_count": 28
       },
       "featured_repos": [
         "amiralibg/Doran",
@@ -131,9 +131,9 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/127998145?v=4",
       "followers": 63,
       "public_repos": 14,
-      "total_stars": 395,
+      "total_stars": 397,
       "activity_30d": {
-        "events_count": 78,
+        "events_count": 77,
         "commits_count": 14,
         "pushes_count": 14
       },
@@ -171,7 +171,7 @@
       "public_repos": 13,
       "total_stars": 147,
       "activity_30d": {
-        "events_count": 68,
+        "events_count": 71,
         "commits_count": 26,
         "pushes_count": 26
       },
@@ -190,8 +190,8 @@
       "total_stars": 43,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 97,
-        "pushes_count": 97
+        "commits_count": 99,
+        "pushes_count": 99
       },
       "featured_repos": [
         "aliinreallife/metto"
@@ -205,11 +205,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/49709301?v=4",
       "followers": 10,
       "public_repos": 33,
-      "total_stars": 56,
+      "total_stars": 57,
       "activity_30d": {
-        "events_count": 2,
-        "commits_count": 1,
-        "pushes_count": 1
+        "events_count": 4,
+        "commits_count": 3,
+        "pushes_count": 3
       },
       "featured_repos": [],
       "rank": 11
