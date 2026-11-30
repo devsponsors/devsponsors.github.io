@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T05:53:49.158556+00:00",
+  "updated_at": "2026-11-30T06:31:58.129080+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
@@ -8,7 +8,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/99926753?v=4",
       "followers": 1860,
       "public_repos": 7,
-      "total_stars": 4040,
+      "total_stars": 4043,
       "activity_30d": {
         "events_count": 8,
         "commits_count": 0,
@@ -26,12 +26,12 @@
       "role_fa": "معمار ایجنت‌های خودمختار & اکوسیستم متن‌باز",
       "avatar_url": "https://avatars.githubusercontent.com/u/101627789?v=4",
       "followers": 444,
-      "public_repos": 337,
+      "public_repos": 338,
       "total_stars": 550,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 58,
-        "pushes_count": 58
+        "commits_count": 57,
+        "pushes_count": 57
       },
       "featured_repos": [
         "FreeMovieIR/freemovieir.github.io",
@@ -49,9 +49,9 @@
       "name_fa": "محمد مهدی عزیزی (TheGreatAzizi)",
       "role_fa": "زیرساخت ابری، لینوکس و سلف‌هاستد",
       "avatar_url": "https://avatars.githubusercontent.com/u/121211931?v=4",
-      "followers": 407,
-      "public_repos": 30,
-      "total_stars": 1191,
+      "followers": 408,
+      "public_repos": 31,
+      "total_stars": 1193,
       "activity_30d": {
         "events_count": 63,
         "commits_count": 36,
@@ -89,7 +89,7 @@
       "name_fa": "بردیا کاظمی (Bardia Kazemi)",
       "role_fa": "آموزش تخصصی گیت و Golang",
       "avatar_url": "https://avatars.githubusercontent.com/u/8832241?v=4",
-      "followers": 79,
+      "followers": 80,
       "public_repos": 10,
       "total_stars": 219,
       "activity_30d": {
@@ -114,9 +114,9 @@
       "public_repos": 41,
       "total_stars": 433,
       "activity_30d": {
-        "events_count": 80,
-        "commits_count": 28,
-        "pushes_count": 28
+        "events_count": 98,
+        "commits_count": 40,
+        "pushes_count": 40
       },
       "featured_repos": [
         "amiralibg/Doran",
@@ -129,9 +129,9 @@
       "name_fa": "محمد مهدی مرتضوی",
       "role_fa": "کاتلین، وایرگارد و فلاتر",
       "avatar_url": "https://avatars.githubusercontent.com/u/127998145?v=4",
-      "followers": 63,
+      "followers": 64,
       "public_repos": 14,
-      "total_stars": 397,
+      "total_stars": 399,
       "activity_30d": {
         "events_count": 77,
         "commits_count": 14,
@@ -171,9 +171,9 @@
       "public_repos": 13,
       "total_stars": 147,
       "activity_30d": {
-        "events_count": 71,
-        "commits_count": 26,
-        "pushes_count": 26
+        "events_count": 79,
+        "commits_count": 25,
+        "pushes_count": 25
       },
       "featured_repos": [
         "bllackbull/Songbird"
@@ -187,7 +187,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/91134550?v=4",
       "followers": 21,
       "public_repos": 22,
-      "total_stars": 43,
+      "total_stars": 44,
       "activity_30d": {
         "events_count": 100,
         "commits_count": 99,
@@ -204,10 +204,10 @@
       "role_fa": "الگوریتم‌های مالی و اتوماسیون داده",
       "avatar_url": "https://avatars.githubusercontent.com/u/49709301?v=4",
       "followers": 10,
-      "public_repos": 33,
+      "public_repos": 34,
       "total_stars": 57,
       "activity_30d": {
-        "events_count": 4,
+        "events_count": 9,
         "commits_count": 3,
         "pushes_count": 3
       },
