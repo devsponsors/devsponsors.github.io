@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-01T14:36:24.816911+00:00",
+  "updated_at": "2026-12-02T20:22:02.226015+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
       "name_fa": "متین سنپای (Matin SenPai)",
       "role_fa": "توسعه ابزارهای شبکه، Go & Rust",
       "avatar_url": "https://avatars.githubusercontent.com/u/99926753?v=4",
-      "followers": 1860,
+      "followers": 1857,
       "public_repos": 7,
-      "total_stars": 4042,
+      "total_stars": 4045,
       "activity_30d": {
-        "events_count": 9,
+        "events_count": 11,
         "commits_count": 0,
         "pushes_count": 0
       },
@@ -25,13 +25,13 @@
       "name_fa": "ریک سانچز (Rick Sanchez)",
       "role_fa": "معمار ایجنت‌های خودمختار & اکوسیستم متن‌باز",
       "avatar_url": "https://avatars.githubusercontent.com/u/101627789?v=4",
-      "followers": 442,
-      "public_repos": 342,
+      "followers": 443,
+      "public_repos": 347,
       "total_stars": 550,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 55,
-        "pushes_count": 55
+        "commits_count": 49,
+        "pushes_count": 49
       },
       "featured_repos": [
         "FreeMovieIR/freemovieir.github.io",
@@ -51,11 +51,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/121211931?v=4",
       "followers": 408,
       "public_repos": 30,
-      "total_stars": 1194,
+      "total_stars": 1196,
       "activity_30d": {
-        "events_count": 54,
-        "commits_count": 27,
-        "pushes_count": 27
+        "events_count": 70,
+        "commits_count": 43,
+        "pushes_count": 43
       },
       "featured_repos": [
         "TheGreatAzizi/Secure-Pastebin-Self-Hosted",
@@ -68,11 +68,11 @@
       "name_fa": "زث (Zeth)",
       "role_fa": "توسعه کلاینت‌های شبکه، Rust, C# & Kotlin",
       "avatar_url": "https://avatars.githubusercontent.com/u/284843906?v=4",
-      "followers": 154,
+      "followers": 155,
       "public_repos": 12,
       "total_stars": 766,
       "activity_30d": {
-        "events_count": 16,
+        "events_count": 12,
         "commits_count": 4,
         "pushes_count": 4
       },
@@ -110,13 +110,13 @@
       "name_fa": "امیرعلی بیگی",
       "role_fa": "توسعه ابزارهای مدرن & تقویم فارسی",
       "avatar_url": "https://avatars.githubusercontent.com/u/43336552?v=4",
-      "followers": 72,
+      "followers": 73,
       "public_repos": 41,
-      "total_stars": 433,
+      "total_stars": 435,
       "activity_30d": {
-        "events_count": 97,
-        "commits_count": 42,
-        "pushes_count": 42
+        "events_count": 72,
+        "commits_count": 33,
+        "pushes_count": 33
       },
       "featured_repos": [
         "amiralibg/Doran",
@@ -131,9 +131,9 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/127998145?v=4",
       "followers": 64,
       "public_repos": 14,
-      "total_stars": 402,
+      "total_stars": 403,
       "activity_30d": {
-        "events_count": 77,
+        "events_count": 75,
         "commits_count": 14,
         "pushes_count": 14
       },
@@ -171,9 +171,9 @@
       "public_repos": 13,
       "total_stars": 148,
       "activity_30d": {
-        "events_count": 81,
-        "commits_count": 28,
-        "pushes_count": 28
+        "events_count": 79,
+        "commits_count": 29,
+        "pushes_count": 29
       },
       "featured_repos": [
         "bllackbull/Songbird"
@@ -187,11 +187,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/91134550?v=4",
       "followers": 21,
       "public_repos": 22,
-      "total_stars": 44,
+      "total_stars": 43,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 80,
-        "pushes_count": 80
+        "commits_count": 77,
+        "pushes_count": 77
       },
       "featured_repos": [
         "aliinreallife/metto"
@@ -204,12 +204,12 @@
       "role_fa": "الگوریتم‌های مالی و اتوماسیون داده",
       "avatar_url": "https://avatars.githubusercontent.com/u/49709301?v=4",
       "followers": 10,
-      "public_repos": 34,
-      "total_stars": 57,
+      "public_repos": 35,
+      "total_stars": 58,
       "activity_30d": {
-        "events_count": 10,
-        "commits_count": 3,
-        "pushes_count": 3
+        "events_count": 23,
+        "commits_count": 7,
+        "pushes_count": 7
       },
       "featured_repos": [],
       "rank": 11
