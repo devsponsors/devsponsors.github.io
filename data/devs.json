@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-03T23:58:39.577514+00:00",
+  "updated_at": "2026-12-04T13:22:51.380241+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
       "name_fa": "متین سنپای (Matin SenPai)",
       "role_fa": "توسعه ابزارهای شبکه، Go & Rust",
       "avatar_url": "https://avatars.githubusercontent.com/u/99926753?v=4",
-      "followers": 1859,
+      "followers": 1860,
       "public_repos": 7,
-      "total_stars": 4046,
+      "total_stars": 4047,
       "activity_30d": {
         "events_count": 9,
         "commits_count": 0,
@@ -30,8 +30,8 @@
       "total_stars": 550,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 46,
-        "pushes_count": 46
+        "commits_count": 45,
+        "pushes_count": 45
       },
       "featured_repos": [
         "FreeMovieIR/freemovieir.github.io",
@@ -51,11 +51,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/121211931?v=4",
       "followers": 408,
       "public_repos": 30,
-      "total_stars": 1197,
+      "total_stars": 1198,
       "activity_30d": {
-        "events_count": 74,
-        "commits_count": 47,
-        "pushes_count": 47
+        "events_count": 75,
+        "commits_count": 51,
+        "pushes_count": 51
       },
       "featured_repos": [
         "TheGreatAzizi/Secure-Pastebin-Self-Hosted",
@@ -68,9 +68,9 @@
       "name_fa": "زث (Zeth)",
       "role_fa": "توسعه کلاینت‌های شبکه، Rust, C# & Kotlin",
       "avatar_url": "https://avatars.githubusercontent.com/u/284843906?v=4",
-      "followers": 155,
+      "followers": 156,
       "public_repos": 12,
-      "total_stars": 767,
+      "total_stars": 768,
       "activity_30d": {
         "events_count": 12,
         "commits_count": 5,
@@ -112,7 +112,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/43336552?v=4",
       "followers": 73,
       "public_repos": 41,
-      "total_stars": 435,
+      "total_stars": 436,
       "activity_30d": {
         "events_count": 69,
         "commits_count": 35,
