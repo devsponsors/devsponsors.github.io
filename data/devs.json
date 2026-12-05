@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-04T13:22:51.380241+00:00",
+  "updated_at": "2026-12-05T06:19:31.196653+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
       "name_fa": "متین سنپای (Matin SenPai)",
       "role_fa": "توسعه ابزارهای شبکه، Go & Rust",
       "avatar_url": "https://avatars.githubusercontent.com/u/99926753?v=4",
-      "followers": 1860,
-      "public_repos": 7,
-      "total_stars": 4047,
+      "followers": 1862,
+      "public_repos": 8,
+      "total_stars": 4050,
       "activity_30d": {
         "events_count": 9,
         "commits_count": 0,
@@ -30,8 +30,8 @@
       "total_stars": 550,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 45,
-        "pushes_count": 45
+        "commits_count": 43,
+        "pushes_count": 43
       },
       "featured_repos": [
         "FreeMovieIR/freemovieir.github.io",
@@ -49,13 +49,13 @@
       "name_fa": "محمد مهدی عزیزی (TheGreatAzizi)",
       "role_fa": "زیرساخت ابری، لینوکس و سلف‌هاستد",
       "avatar_url": "https://avatars.githubusercontent.com/u/121211931?v=4",
-      "followers": 408,
+      "followers": 410,
       "public_repos": 30,
-      "total_stars": 1198,
+      "total_stars": 1202,
       "activity_30d": {
-        "events_count": 75,
-        "commits_count": 51,
-        "pushes_count": 51
+        "events_count": 77,
+        "commits_count": 53,
+        "pushes_count": 53
       },
       "featured_repos": [
         "TheGreatAzizi/Secure-Pastebin-Self-Hosted",
@@ -111,10 +111,10 @@
       "role_fa": "توسعه ابزارهای مدرن & تقویم فارسی",
       "avatar_url": "https://avatars.githubusercontent.com/u/43336552?v=4",
       "followers": 73,
-      "public_repos": 41,
+      "public_repos": 42,
       "total_stars": 436,
       "activity_30d": {
-        "events_count": 69,
+        "events_count": 81,
         "commits_count": 35,
         "pushes_count": 35
       },
@@ -133,9 +133,9 @@
       "public_repos": 14,
       "total_stars": 402,
       "activity_30d": {
-        "events_count": 75,
-        "commits_count": 14,
-        "pushes_count": 14
+        "events_count": 87,
+        "commits_count": 15,
+        "pushes_count": 15
       },
       "featured_repos": [
         "Mahdi-mortazavi/relay",
@@ -190,8 +190,8 @@
       "total_stars": 43,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 76,
-        "pushes_count": 76
+        "commits_count": 75,
+        "pushes_count": 75
       },
       "featured_repos": [
         "aliinreallife/metto"
