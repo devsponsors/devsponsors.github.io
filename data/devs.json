@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T06:19:31.196653+00:00",
+  "updated_at": "2026-12-06T06:03:20.825079+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
@@ -8,11 +8,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/99926753?v=4",
       "followers": 1862,
       "public_repos": 8,
-      "total_stars": 4050,
+      "total_stars": 4052,
       "activity_30d": {
-        "events_count": 9,
-        "commits_count": 0,
-        "pushes_count": 0
+        "events_count": 12,
+        "commits_count": 2,
+        "pushes_count": 2
       },
       "featured_repos": [
         "MatinSenPai/SenPaiScanner",
@@ -25,13 +25,13 @@
       "name_fa": "ریک سانچز (Rick Sanchez)",
       "role_fa": "معمار ایجنت‌های خودمختار & اکوسیستم متن‌باز",
       "avatar_url": "https://avatars.githubusercontent.com/u/101627789?v=4",
-      "followers": 443,
+      "followers": 441,
       "public_repos": 347,
       "total_stars": 550,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 43,
-        "pushes_count": 43
+        "commits_count": 42,
+        "pushes_count": 42
       },
       "featured_repos": [
         "FreeMovieIR/freemovieir.github.io",
@@ -49,13 +49,13 @@
       "name_fa": "محمد مهدی عزیزی (TheGreatAzizi)",
       "role_fa": "زیرساخت ابری، لینوکس و سلف‌هاستد",
       "avatar_url": "https://avatars.githubusercontent.com/u/121211931?v=4",
-      "followers": 410,
+      "followers": 412,
       "public_repos": 30,
-      "total_stars": 1202,
+      "total_stars": 1207,
       "activity_30d": {
-        "events_count": 77,
-        "commits_count": 53,
-        "pushes_count": 53
+        "events_count": 81,
+        "commits_count": 56,
+        "pushes_count": 56
       },
       "featured_repos": [
         "TheGreatAzizi/Secure-Pastebin-Self-Hosted",
@@ -72,7 +72,7 @@
       "public_repos": 12,
       "total_stars": 768,
       "activity_30d": {
-        "events_count": 12,
+        "events_count": 13,
         "commits_count": 5,
         "pushes_count": 5
       },
@@ -114,7 +114,7 @@
       "public_repos": 42,
       "total_stars": 436,
       "activity_30d": {
-        "events_count": 81,
+        "events_count": 85,
         "commits_count": 35,
         "pushes_count": 35
       },
@@ -133,7 +133,7 @@
       "public_repos": 14,
       "total_stars": 402,
       "activity_30d": {
-        "events_count": 87,
+        "events_count": 84,
         "commits_count": 15,
         "pushes_count": 15
       },
@@ -167,7 +167,7 @@
       "name_fa": "پویا خلیلی (Pouya Khalili)",
       "role_fa": "توسعه فول‌استک، Node.js & پیام‌رسان سلف‌هاستد",
       "avatar_url": "https://avatars.githubusercontent.com/u/112873489?v=4",
-      "followers": 30,
+      "followers": 31,
       "public_repos": 13,
       "total_stars": 148,
       "activity_30d": {
@@ -190,8 +190,8 @@
       "total_stars": 43,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 75,
-        "pushes_count": 75
+        "commits_count": 73,
+        "pushes_count": 73
       },
       "featured_repos": [
         "aliinreallife/metto"
@@ -204,12 +204,12 @@
       "role_fa": "الگوریتم‌های مالی و اتوماسیون داده",
       "avatar_url": "https://avatars.githubusercontent.com/u/49709301?v=4",
       "followers": 10,
-      "public_repos": 35,
+      "public_repos": 36,
       "total_stars": 58,
       "activity_30d": {
-        "events_count": 27,
-        "commits_count": 11,
-        "pushes_count": 11
+        "events_count": 31,
+        "commits_count": 13,
+        "pushes_count": 13
       },
       "featured_repos": [],
       "rank": 11
