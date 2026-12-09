@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-08T09:59:49.339234+00:00",
+  "updated_at": "2026-12-09T09:57:11.581413+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
       "name_fa": "متین سنپای (Matin SenPai)",
       "role_fa": "توسعه ابزارهای شبکه، Go & Rust",
       "avatar_url": "https://avatars.githubusercontent.com/u/99926753?v=4",
-      "followers": 1863,
+      "followers": 1864,
       "public_repos": 8,
-      "total_stars": 4061,
+      "total_stars": 4063,
       "activity_30d": {
         "events_count": 13,
         "commits_count": 4,
@@ -49,13 +49,13 @@
       "name_fa": "محمد مهدی عزیزی (TheGreatAzizi)",
       "role_fa": "زیرساخت ابری، لینوکس و سلف‌هاستد",
       "avatar_url": "https://avatars.githubusercontent.com/u/121211931?v=4",
-      "followers": 415,
+      "followers": 414,
       "public_repos": 30,
       "total_stars": 1251,
       "activity_30d": {
-        "events_count": 95,
-        "commits_count": 70,
-        "pushes_count": 70
+        "events_count": 96,
+        "commits_count": 71,
+        "pushes_count": 71
       },
       "featured_repos": [
         "TheGreatAzizi/Secure-Pastebin-Self-Hosted",
@@ -115,8 +115,8 @@
       "total_stars": 437,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 25,
-        "pushes_count": 25
+        "commits_count": 28,
+        "pushes_count": 28
       },
       "featured_repos": [
         "amiralibg/Doran",
@@ -129,9 +129,9 @@
       "name_fa": "محمد مهدی مرتضوی",
       "role_fa": "کاتلین، وایرگارد و فلاتر",
       "avatar_url": "https://avatars.githubusercontent.com/u/127998145?v=4",
-      "followers": 65,
+      "followers": 66,
       "public_repos": 14,
-      "total_stars": 404,
+      "total_stars": 410,
       "activity_30d": {
         "events_count": 93,
         "commits_count": 19,
@@ -149,11 +149,11 @@
       "name_fa": "تایماز اکبری",
       "role_fa": "فرانت‌اند، کامپوننت‌های فارسی و ناوبری",
       "avatar_url": "https://avatars.githubusercontent.com/u/71381670?v=4",
-      "followers": 58,
-      "public_repos": 3,
-      "total_stars": 100,
+      "followers": 59,
+      "public_repos": 4,
+      "total_stars": 106,
       "activity_30d": {
-        "events_count": 14,
+        "events_count": 17,
         "commits_count": 0,
         "pushes_count": 0
       },
@@ -171,9 +171,9 @@
       "public_repos": 13,
       "total_stars": 148,
       "activity_30d": {
-        "events_count": 84,
-        "commits_count": 32,
-        "pushes_count": 32
+        "events_count": 76,
+        "commits_count": 27,
+        "pushes_count": 27
       },
       "featured_repos": [
         "bllackbull/Songbird"
@@ -186,12 +186,12 @@
       "role_fa": "توسعه پلتفرم‌های تعاملی و فول‌استک",
       "avatar_url": "https://avatars.githubusercontent.com/u/91134550?v=4",
       "followers": 21,
-      "public_repos": 22,
-      "total_stars": 43,
+      "public_repos": 18,
+      "total_stars": 42,
       "activity_30d": {
-        "events_count": 100,
-        "commits_count": 73,
-        "pushes_count": 73
+        "events_count": 67,
+        "commits_count": 27,
+        "pushes_count": 27
       },
       "featured_repos": [
         "aliinreallife/metto"
