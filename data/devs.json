@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-10T13:16:37.308446+00:00",
+  "updated_at": "2026-12-11T13:54:04.166837+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
       "name_fa": "متین سنپای (Matin SenPai)",
       "role_fa": "توسعه ابزارهای شبکه، Go & Rust",
       "avatar_url": "https://avatars.githubusercontent.com/u/99926753?v=4",
-      "followers": 1863,
+      "followers": 1865,
       "public_repos": 8,
-      "total_stars": 4068,
+      "total_stars": 4070,
       "activity_30d": {
         "events_count": 13,
         "commits_count": 4,
@@ -25,13 +25,13 @@
       "name_fa": "ریک سانچز (Rick Sanchez)",
       "role_fa": "معمار ایجنت‌های خودمختار & اکوسیستم متن‌باز",
       "avatar_url": "https://avatars.githubusercontent.com/u/101627789?v=4",
-      "followers": 445,
+      "followers": 446,
       "public_repos": 351,
       "total_stars": 550,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 39,
-        "pushes_count": 39
+        "commits_count": 42,
+        "pushes_count": 42
       },
       "featured_repos": [
         "FreeMovieIR/freemovieir.github.io",
@@ -50,8 +50,8 @@
       "role_fa": "زیرساخت ابری، لینوکس و سلف‌هاستد",
       "avatar_url": "https://avatars.githubusercontent.com/u/121211931?v=4",
       "followers": 413,
-      "public_repos": 30,
-      "total_stars": 1254,
+      "public_repos": 31,
+      "total_stars": 1255,
       "activity_30d": {
         "events_count": 94,
         "commits_count": 69,
@@ -72,7 +72,7 @@
       "public_repos": 12,
       "total_stars": 773,
       "activity_30d": {
-        "events_count": 11,
+        "events_count": 17,
         "commits_count": 3,
         "pushes_count": 3
       },
@@ -129,13 +129,13 @@
       "name_fa": "محمد مهدی مرتضوی",
       "role_fa": "کاتلین، وایرگارد و فلاتر",
       "avatar_url": "https://avatars.githubusercontent.com/u/127998145?v=4",
-      "followers": 66,
+      "followers": 67,
       "public_repos": 14,
-      "total_stars": 410,
+      "total_stars": 411,
       "activity_30d": {
-        "events_count": 100,
-        "commits_count": 19,
-        "pushes_count": 19
+        "events_count": 84,
+        "commits_count": 15,
+        "pushes_count": 15
       },
       "featured_repos": [
         "Mahdi-mortazavi/relay",
@@ -149,11 +149,11 @@
       "name_fa": "تایماز اکبری",
       "role_fa": "فرانت‌اند، کامپوننت‌های فارسی و ناوبری",
       "avatar_url": "https://avatars.githubusercontent.com/u/71381670?v=4",
-      "followers": 63,
+      "followers": 64,
       "public_repos": 4,
-      "total_stars": 130,
+      "total_stars": 132,
       "activity_30d": {
-        "events_count": 18,
+        "events_count": 19,
         "commits_count": 2,
         "pushes_count": 2
       },
@@ -171,9 +171,9 @@
       "public_repos": 13,
       "total_stars": 148,
       "activity_30d": {
-        "events_count": 76,
-        "commits_count": 27,
-        "pushes_count": 27
+        "events_count": 74,
+        "commits_count": 26,
+        "pushes_count": 26
       },
       "featured_repos": [
         "bllackbull/Songbird"
@@ -189,7 +189,7 @@
       "public_repos": 19,
       "total_stars": 42,
       "activity_30d": {
-        "events_count": 65,
+        "events_count": 62,
         "commits_count": 25,
         "pushes_count": 25
       },
@@ -207,9 +207,9 @@
       "public_repos": 36,
       "total_stars": 59,
       "activity_30d": {
-        "events_count": 34,
-        "commits_count": 16,
-        "pushes_count": 16
+        "events_count": 38,
+        "commits_count": 20,
+        "pushes_count": 20
       },
       "featured_repos": [],
       "rank": 11
