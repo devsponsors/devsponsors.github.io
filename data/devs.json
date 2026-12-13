@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-12T13:52:07.567593+00:00",
+  "updated_at": "2026-12-13T11:55:18.994235+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
       "name_fa": "متین سنپای (Matin SenPai)",
       "role_fa": "توسعه ابزارهای شبکه، Go & Rust",
       "avatar_url": "https://avatars.githubusercontent.com/u/99926753?v=4",
-      "followers": 1865,
+      "followers": 1866,
       "public_repos": 8,
       "total_stars": 4071,
       "activity_30d": {
@@ -25,13 +25,13 @@
       "name_fa": "ریک سانچز (Rick Sanchez)",
       "role_fa": "معمار ایجنت‌های خودمختار & اکوسیستم متن‌باز",
       "avatar_url": "https://avatars.githubusercontent.com/u/101627789?v=4",
-      "followers": 447,
-      "public_repos": 351,
+      "followers": 446,
+      "public_repos": 352,
       "total_stars": 550,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 48,
-        "pushes_count": 48
+        "commits_count": 52,
+        "pushes_count": 52
       },
       "featured_repos": [
         "FreeMovieIR/freemovieir.github.io",
@@ -49,13 +49,13 @@
       "name_fa": "محمد مهدی عزیزی (TheGreatAzizi)",
       "role_fa": "زیرساخت ابری، لینوکس و سلف‌هاستد",
       "avatar_url": "https://avatars.githubusercontent.com/u/121211931?v=4",
-      "followers": 413,
+      "followers": 412,
       "public_repos": 31,
-      "total_stars": 1259,
+      "total_stars": 1261,
       "activity_30d": {
         "events_count": 94,
-        "commits_count": 77,
-        "pushes_count": 77
+        "commits_count": 81,
+        "pushes_count": 81
       },
       "featured_repos": [
         "TheGreatAzizi/Secure-Pastebin-Self-Hosted",
@@ -70,9 +70,9 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/284843906?v=4",
       "followers": 156,
       "public_repos": 14,
-      "total_stars": 779,
+      "total_stars": 784,
       "activity_30d": {
-        "events_count": 24,
+        "events_count": 22,
         "commits_count": 5,
         "pushes_count": 5
       },
@@ -129,9 +129,9 @@
       "name_fa": "محمد مهدی مرتضوی",
       "role_fa": "کاتلین، وایرگارد و فلاتر",
       "avatar_url": "https://avatars.githubusercontent.com/u/127998145?v=4",
-      "followers": 67,
+      "followers": 68,
       "public_repos": 14,
-      "total_stars": 412,
+      "total_stars": 413,
       "activity_30d": {
         "events_count": 63,
         "commits_count": 10,
@@ -149,11 +149,11 @@
       "name_fa": "تایماز اکبری",
       "role_fa": "فرانت‌اند، کامپوننت‌های فارسی و ناوبری",
       "avatar_url": "https://avatars.githubusercontent.com/u/71381670?v=4",
-      "followers": 64,
+      "followers": 65,
       "public_repos": 4,
-      "total_stars": 134,
+      "total_stars": 139,
       "activity_30d": {
-        "events_count": 19,
+        "events_count": 21,
         "commits_count": 2,
         "pushes_count": 2
       },
@@ -167,13 +167,13 @@
       "name_fa": "پویا خلیلی (Pouya Khalili)",
       "role_fa": "توسعه فول‌استک، Node.js & پیام‌رسان سلف‌هاستد",
       "avatar_url": "https://avatars.githubusercontent.com/u/112873489?v=4",
-      "followers": 31,
+      "followers": 32,
       "public_repos": 13,
-      "total_stars": 148,
+      "total_stars": 149,
       "activity_30d": {
-        "events_count": 74,
-        "commits_count": 26,
-        "pushes_count": 26
+        "events_count": 75,
+        "commits_count": 27,
+        "pushes_count": 27
       },
       "featured_repos": [
         "bllackbull/Songbird"
@@ -187,7 +187,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/91134550?v=4",
       "followers": 21,
       "public_repos": 19,
-      "total_stars": 42,
+      "total_stars": 43,
       "activity_30d": {
         "events_count": 62,
         "commits_count": 26,
@@ -207,9 +207,9 @@
       "public_repos": 36,
       "total_stars": 59,
       "activity_30d": {
-        "events_count": 43,
-        "commits_count": 25,
-        "pushes_count": 25
+        "events_count": 48,
+        "commits_count": 30,
+        "pushes_count": 30
       },
       "featured_repos": [],
       "rank": 11
