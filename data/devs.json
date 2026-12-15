@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-14T12:43:40.286921+00:00",
+  "updated_at": "2026-12-15T18:34:38.496999+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
       "name_fa": "متین سنپای (Matin SenPai)",
       "role_fa": "توسعه ابزارهای شبکه، Go & Rust",
       "avatar_url": "https://avatars.githubusercontent.com/u/99926753?v=4",
-      "followers": 1867,
+      "followers": 1870,
       "public_repos": 8,
-      "total_stars": 4073,
+      "total_stars": 4085,
       "activity_30d": {
-        "events_count": 14,
+        "events_count": 13,
         "commits_count": 4,
         "pushes_count": 4
       },
@@ -25,13 +25,13 @@
       "name_fa": "ریک سانچز (Rick Sanchez)",
       "role_fa": "معمار ایجنت‌های خودمختار & اکوسیستم متن‌باز",
       "avatar_url": "https://avatars.githubusercontent.com/u/101627789?v=4",
-      "followers": 444,
+      "followers": 443,
       "public_repos": 352,
       "total_stars": 550,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 51,
-        "pushes_count": 51
+        "commits_count": 49,
+        "pushes_count": 49
       },
       "featured_repos": [
         "FreeMovieIR/freemovieir.github.io",
@@ -49,13 +49,13 @@
       "name_fa": "محمد مهدی عزیزی (TheGreatAzizi)",
       "role_fa": "زیرساخت ابری، لینوکس و سلف‌هاستد",
       "avatar_url": "https://avatars.githubusercontent.com/u/121211931?v=4",
-      "followers": 413,
-      "public_repos": 31,
-      "total_stars": 1270,
+      "followers": 414,
+      "public_repos": 32,
+      "total_stars": 1273,
       "activity_30d": {
         "events_count": 94,
-        "commits_count": 52,
-        "pushes_count": 52
+        "commits_count": 50,
+        "pushes_count": 50
       },
       "featured_repos": [
         "TheGreatAzizi/Secure-Pastebin-Self-Hosted",
@@ -68,9 +68,9 @@
       "name_fa": "زث (Zeth)",
       "role_fa": "توسعه کلاینت‌های شبکه، Rust, C# & Kotlin",
       "avatar_url": "https://avatars.githubusercontent.com/u/284843906?v=4",
-      "followers": 157,
+      "followers": 158,
       "public_repos": 12,
-      "total_stars": 775,
+      "total_stars": 777,
       "activity_30d": {
         "events_count": 23,
         "commits_count": 5,
@@ -133,9 +133,9 @@
       "public_repos": 14,
       "total_stars": 415,
       "activity_30d": {
-        "events_count": 63,
-        "commits_count": 10,
-        "pushes_count": 10
+        "events_count": 46,
+        "commits_count": 9,
+        "pushes_count": 9
       },
       "featured_repos": [
         "Mahdi-mortazavi/relay",
@@ -149,11 +149,11 @@
       "name_fa": "تایماز اکبری",
       "role_fa": "فرانت‌اند، کامپوننت‌های فارسی و ناوبری",
       "avatar_url": "https://avatars.githubusercontent.com/u/71381670?v=4",
-      "followers": 65,
+      "followers": 64,
       "public_repos": 4,
-      "total_stars": 146,
+      "total_stars": 148,
       "activity_30d": {
-        "events_count": 21,
+        "events_count": 22,
         "commits_count": 2,
         "pushes_count": 2
       },
@@ -167,13 +167,13 @@
       "name_fa": "پویا خلیلی (Pouya Khalili)",
       "role_fa": "توسعه فول‌استک، Node.js & پیام‌رسان سلف‌هاستد",
       "avatar_url": "https://avatars.githubusercontent.com/u/112873489?v=4",
-      "followers": 32,
+      "followers": 33,
       "public_repos": 13,
       "total_stars": 150,
       "activity_30d": {
-        "events_count": 60,
-        "commits_count": 21,
-        "pushes_count": 21
+        "events_count": 39,
+        "commits_count": 20,
+        "pushes_count": 20
       },
       "featured_repos": [
         "bllackbull/Songbird"
@@ -189,7 +189,7 @@
       "public_repos": 19,
       "total_stars": 43,
       "activity_30d": {
-        "events_count": 61,
+        "events_count": 64,
         "commits_count": 26,
         "pushes_count": 26
       },
@@ -207,7 +207,7 @@
       "public_repos": 36,
       "total_stars": 59,
       "activity_30d": {
-        "events_count": 50,
+        "events_count": 49,
         "commits_count": 30,
         "pushes_count": 30
       },
