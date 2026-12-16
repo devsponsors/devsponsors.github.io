@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-15T18:34:38.496999+00:00",
+  "updated_at": "2026-12-16T11:09:39.958356+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
       "name_fa": "متین سنپای (Matin SenPai)",
       "role_fa": "توسعه ابزارهای شبکه، Go & Rust",
       "avatar_url": "https://avatars.githubusercontent.com/u/99926753?v=4",
-      "followers": 1870,
+      "followers": 1871,
       "public_repos": 8,
-      "total_stars": 4085,
+      "total_stars": 4087,
       "activity_30d": {
         "events_count": 13,
         "commits_count": 4,
@@ -93,7 +93,7 @@
       "public_repos": 10,
       "total_stars": 219,
       "activity_30d": {
-        "events_count": 3,
+        "events_count": 4,
         "commits_count": 0,
         "pushes_count": 0
       },
@@ -112,7 +112,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/43336552?v=4",
       "followers": 73,
       "public_repos": 42,
-      "total_stars": 437,
+      "total_stars": 438,
       "activity_30d": {
         "events_count": 100,
         "commits_count": 39,
@@ -131,9 +131,9 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/127998145?v=4",
       "followers": 68,
       "public_repos": 14,
-      "total_stars": 415,
+      "total_stars": 414,
       "activity_30d": {
-        "events_count": 46,
+        "events_count": 39,
         "commits_count": 9,
         "pushes_count": 9
       },
@@ -151,7 +151,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/71381670?v=4",
       "followers": 64,
       "public_repos": 4,
-      "total_stars": 148,
+      "total_stars": 149,
       "activity_30d": {
         "events_count": 22,
         "commits_count": 2,
@@ -171,9 +171,9 @@
       "public_repos": 13,
       "total_stars": 150,
       "activity_30d": {
-        "events_count": 39,
-        "commits_count": 20,
-        "pushes_count": 20
+        "events_count": 40,
+        "commits_count": 21,
+        "pushes_count": 21
       },
       "featured_repos": [
         "bllackbull/Songbird"
@@ -190,8 +190,8 @@
       "total_stars": 43,
       "activity_30d": {
         "events_count": 64,
-        "commits_count": 26,
-        "pushes_count": 26
+        "commits_count": 27,
+        "pushes_count": 27
       },
       "featured_repos": [
         "aliinreallife/metto"
@@ -207,7 +207,7 @@
       "public_repos": 36,
       "total_stars": 59,
       "activity_30d": {
-        "events_count": 49,
+        "events_count": 50,
         "commits_count": 30,
         "pushes_count": 30
       },
