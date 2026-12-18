@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-17T04:50:33.650886+00:00",
+  "updated_at": "2026-12-18T04:09:30.365336+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
       "name_fa": "متین سنپای (Matin SenPai)",
       "role_fa": "توسعه ابزارهای شبکه، Go & Rust",
       "avatar_url": "https://avatars.githubusercontent.com/u/99926753?v=4",
-      "followers": 1872,
+      "followers": 1873,
       "public_repos": 8,
-      "total_stars": 4085,
+      "total_stars": 4087,
       "activity_30d": {
-        "events_count": 12,
+        "events_count": 13,
         "commits_count": 4,
         "pushes_count": 4
       },
@@ -25,13 +25,13 @@
       "name_fa": "ریک سانچز (Rick Sanchez)",
       "role_fa": "معمار ایجنت‌های خودمختار & اکوسیستم متن‌باز",
       "avatar_url": "https://avatars.githubusercontent.com/u/101627789?v=4",
-      "followers": 443,
+      "followers": 444,
       "public_repos": 352,
       "total_stars": 550,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 49,
-        "pushes_count": 49
+        "commits_count": 48,
+        "pushes_count": 48
       },
       "featured_repos": [
         "FreeMovieIR/freemovieir.github.io",
@@ -49,13 +49,13 @@
       "name_fa": "محمد مهدی عزیزی (TheGreatAzizi)",
       "role_fa": "زیرساخت ابری، لینوکس و سلف‌هاستد",
       "avatar_url": "https://avatars.githubusercontent.com/u/121211931?v=4",
-      "followers": 414,
+      "followers": 415,
       "public_repos": 32,
       "total_stars": 1274,
       "activity_30d": {
         "events_count": 96,
-        "commits_count": 45,
-        "pushes_count": 45
+        "commits_count": 46,
+        "pushes_count": 46
       },
       "featured_repos": [
         "TheGreatAzizi/Secure-Pastebin-Self-Hosted",
@@ -70,11 +70,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/284843906?v=4",
       "followers": 159,
       "public_repos": 12,
-      "total_stars": 778,
+      "total_stars": 781,
       "activity_30d": {
-        "events_count": 24,
-        "commits_count": 5,
-        "pushes_count": 5
+        "events_count": 25,
+        "commits_count": 6,
+        "pushes_count": 6
       },
       "featured_repos": [
         "ZethRise/SpoofGUI",
@@ -131,9 +131,9 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/127998145?v=4",
       "followers": 68,
       "public_repos": 14,
-      "total_stars": 414,
+      "total_stars": 416,
       "activity_30d": {
-        "events_count": 35,
+        "events_count": 34,
         "commits_count": 6,
         "pushes_count": 6
       },
@@ -151,11 +151,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/71381670?v=4",
       "followers": 64,
       "public_repos": 4,
-      "total_stars": 150,
+      "total_stars": 151,
       "activity_30d": {
         "events_count": 21,
-        "commits_count": 2,
-        "pushes_count": 2
+        "commits_count": 3,
+        "pushes_count": 3
       },
       "featured_repos": [
         "taymakz/tehgo"
@@ -187,11 +187,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/91134550?v=4",
       "followers": 21,
       "public_repos": 19,
-      "total_stars": 43,
+      "total_stars": 45,
       "activity_30d": {
-        "events_count": 63,
-        "commits_count": 26,
-        "pushes_count": 26
+        "events_count": 87,
+        "commits_count": 27,
+        "pushes_count": 27
       },
       "featured_repos": [
         "aliinreallife/metto"
@@ -204,12 +204,12 @@
       "role_fa": "الگوریتم‌های مالی و اتوماسیون داده",
       "avatar_url": "https://avatars.githubusercontent.com/u/49709301?v=4",
       "followers": 10,
-      "public_repos": 36,
+      "public_repos": 37,
       "total_stars": 59,
       "activity_30d": {
-        "events_count": 51,
-        "commits_count": 30,
-        "pushes_count": 30
+        "events_count": 57,
+        "commits_count": 33,
+        "pushes_count": 33
       },
       "featured_repos": [],
       "rank": 11
