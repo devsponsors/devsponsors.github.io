@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-18T04:09:30.365336+00:00",
+  "updated_at": "2026-12-19T04:03:42.710922+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
       "name_fa": "متین سنپای (Matin SenPai)",
       "role_fa": "توسعه ابزارهای شبکه، Go & Rust",
       "avatar_url": "https://avatars.githubusercontent.com/u/99926753?v=4",
-      "followers": 1873,
+      "followers": 1874,
       "public_repos": 8,
-      "total_stars": 4087,
+      "total_stars": 4088,
       "activity_30d": {
-        "events_count": 13,
+        "events_count": 12,
         "commits_count": 4,
         "pushes_count": 4
       },
@@ -25,7 +25,7 @@
       "name_fa": "ریک سانچز (Rick Sanchez)",
       "role_fa": "معمار ایجنت‌های خودمختار & اکوسیستم متن‌باز",
       "avatar_url": "https://avatars.githubusercontent.com/u/101627789?v=4",
-      "followers": 444,
+      "followers": 445,
       "public_repos": 352,
       "total_stars": 550,
       "activity_30d": {
@@ -51,11 +51,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/121211931?v=4",
       "followers": 415,
       "public_repos": 32,
-      "total_stars": 1274,
+      "total_stars": 1277,
       "activity_30d": {
-        "events_count": 96,
-        "commits_count": 46,
-        "pushes_count": 46
+        "events_count": 98,
+        "commits_count": 47,
+        "pushes_count": 47
       },
       "featured_repos": [
         "TheGreatAzizi/Secure-Pastebin-Self-Hosted",
@@ -70,11 +70,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/284843906?v=4",
       "followers": 159,
       "public_repos": 12,
-      "total_stars": 781,
+      "total_stars": 783,
       "activity_30d": {
-        "events_count": 25,
-        "commits_count": 6,
-        "pushes_count": 6
+        "events_count": 24,
+        "commits_count": 5,
+        "pushes_count": 5
       },
       "featured_repos": [
         "ZethRise/SpoofGUI",
@@ -89,7 +89,7 @@
       "name_fa": "بردیا کاظمی (Bardia Kazemi)",
       "role_fa": "آموزش تخصصی گیت و Golang",
       "avatar_url": "https://avatars.githubusercontent.com/u/8832241?v=4",
-      "followers": 80,
+      "followers": 79,
       "public_repos": 10,
       "total_stars": 219,
       "activity_30d": {
@@ -115,8 +115,8 @@
       "total_stars": 438,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 39,
-        "pushes_count": 39
+        "commits_count": 40,
+        "pushes_count": 40
       },
       "featured_repos": [
         "amiralibg/Doran",
@@ -131,7 +131,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/127998145?v=4",
       "followers": 68,
       "public_repos": 14,
-      "total_stars": 416,
+      "total_stars": 415,
       "activity_30d": {
         "events_count": 34,
         "commits_count": 6,
@@ -149,11 +149,11 @@
       "name_fa": "تایماز اکبری",
       "role_fa": "فرانت‌اند، کامپوننت‌های فارسی و ناوبری",
       "avatar_url": "https://avatars.githubusercontent.com/u/71381670?v=4",
-      "followers": 64,
+      "followers": 66,
       "public_repos": 4,
-      "total_stars": 151,
+      "total_stars": 156,
       "activity_30d": {
-        "events_count": 21,
+        "events_count": 22,
         "commits_count": 3,
         "pushes_count": 3
       },
@@ -189,9 +189,9 @@
       "public_repos": 19,
       "total_stars": 45,
       "activity_30d": {
-        "events_count": 87,
-        "commits_count": 27,
-        "pushes_count": 27
+        "events_count": 92,
+        "commits_count": 29,
+        "pushes_count": 29
       },
       "featured_repos": [
         "aliinreallife/metto"
