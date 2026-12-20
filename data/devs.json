@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-19T04:03:42.710922+00:00",
+  "updated_at": "2026-12-20T03:51:24.555482+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
       "name_fa": "متین سنپای (Matin SenPai)",
       "role_fa": "توسعه ابزارهای شبکه، Go & Rust",
       "avatar_url": "https://avatars.githubusercontent.com/u/99926753?v=4",
-      "followers": 1874,
+      "followers": 1875,
       "public_repos": 8,
-      "total_stars": 4088,
+      "total_stars": 4094,
       "activity_30d": {
         "events_count": 12,
         "commits_count": 4,
@@ -25,13 +25,13 @@
       "name_fa": "ریک سانچز (Rick Sanchez)",
       "role_fa": "معمار ایجنت‌های خودمختار & اکوسیستم متن‌باز",
       "avatar_url": "https://avatars.githubusercontent.com/u/101627789?v=4",
-      "followers": 445,
-      "public_repos": 352,
+      "followers": 447,
+      "public_repos": 354,
       "total_stars": 550,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 48,
-        "pushes_count": 48
+        "commits_count": 42,
+        "pushes_count": 42
       },
       "featured_repos": [
         "FreeMovieIR/freemovieir.github.io",
@@ -51,11 +51,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/121211931?v=4",
       "followers": 415,
       "public_repos": 32,
-      "total_stars": 1277,
+      "total_stars": 1279,
       "activity_30d": {
-        "events_count": 98,
-        "commits_count": 47,
-        "pushes_count": 47
+        "events_count": 99,
+        "commits_count": 48,
+        "pushes_count": 48
       },
       "featured_repos": [
         "TheGreatAzizi/Secure-Pastebin-Self-Hosted",
@@ -70,11 +70,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/284843906?v=4",
       "followers": 159,
       "public_repos": 12,
-      "total_stars": 783,
+      "total_stars": 782,
       "activity_30d": {
-        "events_count": 24,
-        "commits_count": 5,
-        "pushes_count": 5
+        "events_count": 26,
+        "commits_count": 6,
+        "pushes_count": 6
       },
       "featured_repos": [
         "ZethRise/SpoofGUI",
@@ -89,11 +89,11 @@
       "name_fa": "بردیا کاظمی (Bardia Kazemi)",
       "role_fa": "آموزش تخصصی گیت و Golang",
       "avatar_url": "https://avatars.githubusercontent.com/u/8832241?v=4",
-      "followers": 79,
+      "followers": 78,
       "public_repos": 10,
       "total_stars": 219,
       "activity_30d": {
-        "events_count": 4,
+        "events_count": 5,
         "commits_count": 0,
         "pushes_count": 0
       },
@@ -111,12 +111,12 @@
       "role_fa": "توسعه ابزارهای مدرن & تقویم فارسی",
       "avatar_url": "https://avatars.githubusercontent.com/u/43336552?v=4",
       "followers": 73,
-      "public_repos": 42,
+      "public_repos": 43,
       "total_stars": 438,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 40,
-        "pushes_count": 40
+        "commits_count": 41,
+        "pushes_count": 41
       },
       "featured_repos": [
         "amiralibg/Doran",
@@ -133,9 +133,9 @@
       "public_repos": 14,
       "total_stars": 415,
       "activity_30d": {
-        "events_count": 34,
-        "commits_count": 6,
-        "pushes_count": 6
+        "events_count": 23,
+        "commits_count": 0,
+        "pushes_count": 0
       },
       "featured_repos": [
         "Mahdi-mortazavi/relay",
@@ -151,9 +151,9 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/71381670?v=4",
       "followers": 66,
       "public_repos": 4,
-      "total_stars": 156,
+      "total_stars": 157,
       "activity_30d": {
-        "events_count": 22,
+        "events_count": 21,
         "commits_count": 3,
         "pushes_count": 3
       },
@@ -171,9 +171,9 @@
       "public_repos": 13,
       "total_stars": 150,
       "activity_30d": {
-        "events_count": 40,
-        "commits_count": 21,
-        "pushes_count": 21
+        "events_count": 41,
+        "commits_count": 22,
+        "pushes_count": 22
       },
       "featured_repos": [
         "bllackbull/Songbird"
@@ -187,7 +187,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/91134550?v=4",
       "followers": 21,
       "public_repos": 19,
-      "total_stars": 45,
+      "total_stars": 46,
       "activity_30d": {
         "events_count": 92,
         "commits_count": 29,
