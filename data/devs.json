@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-22T05:44:20.907112+00:00",
+  "updated_at": "2026-12-23T04:57:46.390456+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
       "name_fa": "متین سنپای (Matin SenPai)",
       "role_fa": "توسعه ابزارهای شبکه، Go & Rust",
       "avatar_url": "https://avatars.githubusercontent.com/u/99926753?v=4",
-      "followers": 1881,
+      "followers": 1883,
       "public_repos": 8,
       "total_stars": 4094,
       "activity_30d": {
@@ -25,13 +25,13 @@
       "name_fa": "ریک سانچز (Rick Sanchez)",
       "role_fa": "معمار ایجنت‌های خودمختار & اکوسیستم متن‌باز",
       "avatar_url": "https://avatars.githubusercontent.com/u/101627789?v=4",
-      "followers": 449,
-      "public_repos": 354,
+      "followers": 448,
+      "public_repos": 356,
       "total_stars": 550,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 41,
-        "pushes_count": 41
+        "commits_count": 37,
+        "pushes_count": 37
       },
       "featured_repos": [
         "FreeMovieIR/freemovieir.github.io",
@@ -49,7 +49,7 @@
       "name_fa": "محمد مهدی عزیزی (TheGreatAzizi)",
       "role_fa": "زیرساخت ابری، لینوکس و سلف‌هاستد",
       "avatar_url": "https://avatars.githubusercontent.com/u/121211931?v=4",
-      "followers": 416,
+      "followers": 417,
       "public_repos": 32,
       "total_stars": 1280,
       "activity_30d": {
@@ -68,13 +68,13 @@
       "name_fa": "زث (Zeth)",
       "role_fa": "توسعه کلاینت‌های شبکه، Rust, C# & Kotlin",
       "avatar_url": "https://avatars.githubusercontent.com/u/284843906?v=4",
-      "followers": 161,
+      "followers": 162,
       "public_repos": 12,
       "total_stars": 783,
       "activity_30d": {
-        "events_count": 30,
-        "commits_count": 10,
-        "pushes_count": 10
+        "events_count": 33,
+        "commits_count": 11,
+        "pushes_count": 11
       },
       "featured_repos": [
         "ZethRise/SpoofGUI",
@@ -110,9 +110,9 @@
       "name_fa": "امیرعلی بیگی",
       "role_fa": "توسعه ابزارهای مدرن & تقویم فارسی",
       "avatar_url": "https://avatars.githubusercontent.com/u/43336552?v=4",
-      "followers": 75,
+      "followers": 76,
       "public_repos": 43,
-      "total_stars": 444,
+      "total_stars": 447,
       "activity_30d": {
         "events_count": 98,
         "commits_count": 45,
@@ -131,7 +131,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/127998145?v=4",
       "followers": 68,
       "public_repos": 14,
-      "total_stars": 415,
+      "total_stars": 416,
       "activity_30d": {
         "events_count": 25,
         "commits_count": 0,
@@ -151,9 +151,9 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/71381670?v=4",
       "followers": 66,
       "public_repos": 4,
-      "total_stars": 158,
+      "total_stars": 159,
       "activity_30d": {
-        "events_count": 20,
+        "events_count": 19,
         "commits_count": 3,
         "pushes_count": 3
       },
@@ -171,9 +171,9 @@
       "public_repos": 13,
       "total_stars": 150,
       "activity_30d": {
-        "events_count": 43,
-        "commits_count": 25,
-        "pushes_count": 25
+        "events_count": 45,
+        "commits_count": 26,
+        "pushes_count": 26
       },
       "featured_repos": [
         "bllackbull/Songbird"
@@ -190,8 +190,8 @@
       "total_stars": 46,
       "activity_30d": {
         "events_count": 98,
-        "commits_count": 17,
-        "pushes_count": 17
+        "commits_count": 18,
+        "pushes_count": 18
       },
       "featured_repos": [
         "aliinreallife/metto"
