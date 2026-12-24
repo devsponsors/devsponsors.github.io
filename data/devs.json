@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T04:57:46.390456+00:00",
+  "updated_at": "2026-12-24T05:04:04.773232+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
@@ -8,7 +8,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/99926753?v=4",
       "followers": 1883,
       "public_repos": 8,
-      "total_stars": 4094,
+      "total_stars": 4091,
       "activity_30d": {
         "events_count": 12,
         "commits_count": 4,
@@ -30,8 +30,8 @@
       "total_stars": 550,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 37,
-        "pushes_count": 37
+        "commits_count": 48,
+        "pushes_count": 48
       },
       "featured_repos": [
         "FreeMovieIR/freemovieir.github.io",
@@ -49,13 +49,13 @@
       "name_fa": "محمد مهدی عزیزی (TheGreatAzizi)",
       "role_fa": "زیرساخت ابری، لینوکس و سلف‌هاستد",
       "avatar_url": "https://avatars.githubusercontent.com/u/121211931?v=4",
-      "followers": 417,
+      "followers": 418,
       "public_repos": 32,
       "total_stars": 1280,
       "activity_30d": {
         "events_count": 99,
-        "commits_count": 46,
-        "pushes_count": 46
+        "commits_count": 45,
+        "pushes_count": 45
       },
       "featured_repos": [
         "TheGreatAzizi/Secure-Pastebin-Self-Hosted",
@@ -68,13 +68,13 @@
       "name_fa": "زث (Zeth)",
       "role_fa": "توسعه کلاینت‌های شبکه، Rust, C# & Kotlin",
       "avatar_url": "https://avatars.githubusercontent.com/u/284843906?v=4",
-      "followers": 162,
+      "followers": 163,
       "public_repos": 12,
       "total_stars": 783,
       "activity_30d": {
-        "events_count": 33,
-        "commits_count": 11,
-        "pushes_count": 11
+        "events_count": 37,
+        "commits_count": 15,
+        "pushes_count": 15
       },
       "featured_repos": [
         "ZethRise/SpoofGUI",
@@ -93,7 +93,7 @@
       "public_repos": 10,
       "total_stars": 219,
       "activity_30d": {
-        "events_count": 3,
+        "events_count": 4,
         "commits_count": 0,
         "pushes_count": 0
       },
@@ -133,7 +133,7 @@
       "public_repos": 14,
       "total_stars": 416,
       "activity_30d": {
-        "events_count": 25,
+        "events_count": 24,
         "commits_count": 0,
         "pushes_count": 0
       },
@@ -149,11 +149,11 @@
       "name_fa": "تایماز اکبری",
       "role_fa": "فرانت‌اند، کامپوننت‌های فارسی و ناوبری",
       "avatar_url": "https://avatars.githubusercontent.com/u/71381670?v=4",
-      "followers": 66,
+      "followers": 67,
       "public_repos": 4,
-      "total_stars": 159,
+      "total_stars": 158,
       "activity_30d": {
-        "events_count": 19,
+        "events_count": 18,
         "commits_count": 3,
         "pushes_count": 3
       },
@@ -171,9 +171,9 @@
       "public_repos": 13,
       "total_stars": 150,
       "activity_30d": {
-        "events_count": 45,
-        "commits_count": 26,
-        "pushes_count": 26
+        "events_count": 44,
+        "commits_count": 24,
+        "pushes_count": 24
       },
       "featured_repos": [
         "bllackbull/Songbird"
@@ -190,8 +190,8 @@
       "total_stars": 46,
       "activity_30d": {
         "events_count": 98,
-        "commits_count": 18,
-        "pushes_count": 18
+        "commits_count": 20,
+        "pushes_count": 20
       },
       "featured_repos": [
         "aliinreallife/metto"
