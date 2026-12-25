@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T05:04:04.773232+00:00",
+  "updated_at": "2026-12-25T04:51:23.460530+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
@@ -7,12 +7,12 @@
       "role_fa": "توسعه ابزارهای شبکه، Go & Rust",
       "avatar_url": "https://avatars.githubusercontent.com/u/99926753?v=4",
       "followers": 1883,
-      "public_repos": 8,
-      "total_stars": 4091,
+      "public_repos": 9,
+      "total_stars": 4093,
       "activity_30d": {
-        "events_count": 12,
-        "commits_count": 4,
-        "pushes_count": 4
+        "events_count": 14,
+        "commits_count": 5,
+        "pushes_count": 5
       },
       "featured_repos": [
         "MatinSenPai/SenPaiScanner",
@@ -26,12 +26,12 @@
       "role_fa": "معمار ایجنت‌های خودمختار & اکوسیستم متن‌باز",
       "avatar_url": "https://avatars.githubusercontent.com/u/101627789?v=4",
       "followers": 448,
-      "public_repos": 356,
+      "public_repos": 357,
       "total_stars": 550,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 48,
-        "pushes_count": 48
+        "commits_count": 51,
+        "pushes_count": 51
       },
       "featured_repos": [
         "FreeMovieIR/freemovieir.github.io",
@@ -51,11 +51,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/121211931?v=4",
       "followers": 418,
       "public_repos": 32,
-      "total_stars": 1280,
+      "total_stars": 1279,
       "activity_30d": {
         "events_count": 99,
-        "commits_count": 45,
-        "pushes_count": 45
+        "commits_count": 44,
+        "pushes_count": 44
       },
       "featured_repos": [
         "TheGreatAzizi/Secure-Pastebin-Self-Hosted",
@@ -70,11 +70,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/284843906?v=4",
       "followers": 163,
       "public_repos": 12,
-      "total_stars": 783,
+      "total_stars": 784,
       "activity_30d": {
         "events_count": 37,
-        "commits_count": 15,
-        "pushes_count": 15
+        "commits_count": 16,
+        "pushes_count": 16
       },
       "featured_repos": [
         "ZethRise/SpoofGUI",
@@ -131,7 +131,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/127998145?v=4",
       "followers": 68,
       "public_repos": 14,
-      "total_stars": 416,
+      "total_stars": 418,
       "activity_30d": {
         "events_count": 24,
         "commits_count": 0,
@@ -153,7 +153,7 @@
       "public_repos": 4,
       "total_stars": 158,
       "activity_30d": {
-        "events_count": 18,
+        "events_count": 19,
         "commits_count": 3,
         "pushes_count": 3
       },
@@ -171,9 +171,9 @@
       "public_repos": 13,
       "total_stars": 150,
       "activity_30d": {
-        "events_count": 44,
-        "commits_count": 24,
-        "pushes_count": 24
+        "events_count": 47,
+        "commits_count": 26,
+        "pushes_count": 26
       },
       "featured_repos": [
         "bllackbull/Songbird"
@@ -190,8 +190,8 @@
       "total_stars": 46,
       "activity_30d": {
         "events_count": 98,
-        "commits_count": 20,
-        "pushes_count": 20
+        "commits_count": 23,
+        "pushes_count": 23
       },
       "featured_repos": [
         "aliinreallife/metto"
@@ -208,8 +208,8 @@
       "total_stars": 59,
       "activity_30d": {
         "events_count": 57,
-        "commits_count": 33,
-        "pushes_count": 33
+        "commits_count": 32,
+        "pushes_count": 32
       },
       "featured_repos": [],
       "rank": 11
