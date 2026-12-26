@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-25T04:51:23.460530+00:00",
+  "updated_at": "2026-12-26T04:48:21.636166+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
       "name_fa": "متین سنپای (Matin SenPai)",
       "role_fa": "توسعه ابزارهای شبکه، Go & Rust",
       "avatar_url": "https://avatars.githubusercontent.com/u/99926753?v=4",
-      "followers": 1883,
+      "followers": 1901,
       "public_repos": 9,
-      "total_stars": 4093,
+      "total_stars": 4162,
       "activity_30d": {
-        "events_count": 14,
+        "events_count": 41,
         "commits_count": 5,
         "pushes_count": 5
       },
@@ -25,13 +25,13 @@
       "name_fa": "ریک سانچز (Rick Sanchez)",
       "role_fa": "معمار ایجنت‌های خودمختار & اکوسیستم متن‌باز",
       "avatar_url": "https://avatars.githubusercontent.com/u/101627789?v=4",
-      "followers": 448,
-      "public_repos": 357,
+      "followers": 449,
+      "public_repos": 358,
       "total_stars": 550,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 51,
-        "pushes_count": 51
+        "commits_count": 50,
+        "pushes_count": 50
       },
       "featured_repos": [
         "FreeMovieIR/freemovieir.github.io",
@@ -49,13 +49,13 @@
       "name_fa": "محمد مهدی عزیزی (TheGreatAzizi)",
       "role_fa": "زیرساخت ابری، لینوکس و سلف‌هاستد",
       "avatar_url": "https://avatars.githubusercontent.com/u/121211931?v=4",
-      "followers": 418,
-      "public_repos": 32,
+      "followers": 422,
+      "public_repos": 30,
       "total_stars": 1279,
       "activity_30d": {
-        "events_count": 99,
-        "commits_count": 44,
-        "pushes_count": 44
+        "events_count": 91,
+        "commits_count": 38,
+        "pushes_count": 38
       },
       "featured_repos": [
         "TheGreatAzizi/Secure-Pastebin-Self-Hosted",
@@ -68,7 +68,7 @@
       "name_fa": "زث (Zeth)",
       "role_fa": "توسعه کلاینت‌های شبکه، Rust, C# & Kotlin",
       "avatar_url": "https://avatars.githubusercontent.com/u/284843906?v=4",
-      "followers": 163,
+      "followers": 164,
       "public_repos": 12,
       "total_stars": 784,
       "activity_30d": {
@@ -110,13 +110,13 @@
       "name_fa": "امیرعلی بیگی",
       "role_fa": "توسعه ابزارهای مدرن & تقویم فارسی",
       "avatar_url": "https://avatars.githubusercontent.com/u/43336552?v=4",
-      "followers": 76,
-      "public_repos": 43,
-      "total_stars": 447,
+      "followers": 77,
+      "public_repos": 44,
+      "total_stars": 450,
       "activity_30d": {
         "events_count": 98,
-        "commits_count": 45,
-        "pushes_count": 45
+        "commits_count": 46,
+        "pushes_count": 46
       },
       "featured_repos": [
         "amiralibg/Doran",
@@ -133,9 +133,9 @@
       "public_repos": 14,
       "total_stars": 418,
       "activity_30d": {
-        "events_count": 24,
-        "commits_count": 0,
-        "pushes_count": 0
+        "events_count": 26,
+        "commits_count": 1,
+        "pushes_count": 1
       },
       "featured_repos": [
         "Mahdi-mortazavi/relay",
@@ -151,9 +151,9 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/71381670?v=4",
       "followers": 67,
       "public_repos": 4,
-      "total_stars": 158,
+      "total_stars": 159,
       "activity_30d": {
-        "events_count": 19,
+        "events_count": 20,
         "commits_count": 3,
         "pushes_count": 3
       },
@@ -190,8 +190,8 @@
       "total_stars": 46,
       "activity_30d": {
         "events_count": 98,
-        "commits_count": 23,
-        "pushes_count": 23
+        "commits_count": 25,
+        "pushes_count": 25
       },
       "featured_repos": [
         "aliinreallife/metto"
