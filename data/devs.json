@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-28T04:59:01.516167+00:00",
+  "updated_at": "2026-12-29T06:06:31.186747+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
       "name_fa": "متین سنپای (Matin SenPai)",
       "role_fa": "توسعه ابزارهای شبکه، Go & Rust",
       "avatar_url": "https://avatars.githubusercontent.com/u/99926753?v=4",
-      "followers": 1934,
+      "followers": 1939,
       "public_repos": 9,
-      "total_stars": 4306,
+      "total_stars": 4319,
       "activity_30d": {
-        "events_count": 73,
+        "events_count": 77,
         "commits_count": 16,
         "pushes_count": 16
       },
@@ -25,13 +25,13 @@
       "name_fa": "ریک سانچز (Rick Sanchez)",
       "role_fa": "معمار ایجنت‌های خودمختار & اکوسیستم متن‌باز",
       "avatar_url": "https://avatars.githubusercontent.com/u/101627789?v=4",
-      "followers": 460,
-      "public_repos": 362,
+      "followers": 467,
+      "public_repos": 364,
       "total_stars": 550,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 55,
-        "pushes_count": 55
+        "commits_count": 46,
+        "pushes_count": 46
       },
       "featured_repos": [
         "FreeMovieIR/freemovieir.github.io",
@@ -51,11 +51,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/121211931?v=4",
       "followers": 423,
       "public_repos": 31,
-      "total_stars": 1281,
+      "total_stars": 1285,
       "activity_30d": {
-        "events_count": 93,
-        "commits_count": 37,
-        "pushes_count": 37
+        "events_count": 98,
+        "commits_count": 36,
+        "pushes_count": 36
       },
       "featured_repos": [
         "TheGreatAzizi/Secure-Pastebin-Self-Hosted",
@@ -72,9 +72,9 @@
       "public_repos": 12,
       "total_stars": 787,
       "activity_30d": {
-        "events_count": 37,
-        "commits_count": 16,
-        "pushes_count": 16
+        "events_count": 41,
+        "commits_count": 17,
+        "pushes_count": 17
       },
       "featured_repos": [
         "ZethRise/SpoofGUI",
@@ -112,7 +112,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/43336552?v=4",
       "followers": 77,
       "public_repos": 43,
-      "total_stars": 444,
+      "total_stars": 445,
       "activity_30d": {
         "events_count": 98,
         "commits_count": 46,
@@ -129,13 +129,13 @@
       "name_fa": "محمد مهدی مرتضوی",
       "role_fa": "کاتلین، وایرگارد و فلاتر",
       "avatar_url": "https://avatars.githubusercontent.com/u/127998145?v=4",
-      "followers": 69,
+      "followers": 72,
       "public_repos": 14,
-      "total_stars": 420,
+      "total_stars": 427,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 52,
-        "pushes_count": 52
+        "commits_count": 62,
+        "pushes_count": 62
       },
       "featured_repos": [
         "Mahdi-mortazavi/relay",
@@ -149,11 +149,11 @@
       "name_fa": "تایماز اکبری",
       "role_fa": "فرانت‌اند، کامپوننت‌های فارسی و ناوبری",
       "avatar_url": "https://avatars.githubusercontent.com/u/71381670?v=4",
-      "followers": 67,
+      "followers": 66,
       "public_repos": 4,
       "total_stars": 159,
       "activity_30d": {
-        "events_count": 19,
+        "events_count": 20,
         "commits_count": 3,
         "pushes_count": 3
       },
@@ -171,7 +171,7 @@
       "public_repos": 13,
       "total_stars": 150,
       "activity_30d": {
-        "events_count": 54,
+        "events_count": 50,
         "commits_count": 30,
         "pushes_count": 30
       },
@@ -187,11 +187,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/91134550?v=4",
       "followers": 21,
       "public_repos": 19,
-      "total_stars": 47,
+      "total_stars": 48,
       "activity_30d": {
-        "events_count": 97,
-        "commits_count": 41,
-        "pushes_count": 41
+        "events_count": 100,
+        "commits_count": 55,
+        "pushes_count": 55
       },
       "featured_repos": [
         "aliinreallife/metto"
