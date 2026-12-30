@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-29T06:06:31.186747+00:00",
+  "updated_at": "2026-12-30T05:10:49.158999+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
       "name_fa": "متین سنپای (Matin SenPai)",
       "role_fa": "توسعه ابزارهای شبکه، Go & Rust",
       "avatar_url": "https://avatars.githubusercontent.com/u/99926753?v=4",
-      "followers": 1939,
+      "followers": 1941,
       "public_repos": 9,
-      "total_stars": 4319,
+      "total_stars": 4329,
       "activity_30d": {
-        "events_count": 77,
-        "commits_count": 16,
-        "pushes_count": 16
+        "events_count": 78,
+        "commits_count": 17,
+        "pushes_count": 17
       },
       "featured_repos": [
         "MatinSenPai/SenPaiScanner",
@@ -26,12 +26,12 @@
       "role_fa": "معمار ایجنت‌های خودمختار & اکوسیستم متن‌باز",
       "avatar_url": "https://avatars.githubusercontent.com/u/101627789?v=4",
       "followers": 467,
-      "public_repos": 364,
+      "public_repos": 365,
       "total_stars": 550,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 46,
-        "pushes_count": 46
+        "commits_count": 41,
+        "pushes_count": 41
       },
       "featured_repos": [
         "FreeMovieIR/freemovieir.github.io",
@@ -49,13 +49,13 @@
       "name_fa": "محمد مهدی عزیزی (TheGreatAzizi)",
       "role_fa": "زیرساخت ابری، لینوکس و سلف‌هاستد",
       "avatar_url": "https://avatars.githubusercontent.com/u/121211931?v=4",
-      "followers": 423,
+      "followers": 426,
       "public_repos": 31,
-      "total_stars": 1285,
+      "total_stars": 1295,
       "activity_30d": {
         "events_count": 98,
-        "commits_count": 36,
-        "pushes_count": 36
+        "commits_count": 38,
+        "pushes_count": 38
       },
       "featured_repos": [
         "TheGreatAzizi/Secure-Pastebin-Self-Hosted",
@@ -68,9 +68,9 @@
       "name_fa": "زث (Zeth)",
       "role_fa": "توسعه کلاینت‌های شبکه، Rust, C# & Kotlin",
       "avatar_url": "https://avatars.githubusercontent.com/u/284843906?v=4",
-      "followers": 165,
+      "followers": 166,
       "public_repos": 12,
-      "total_stars": 787,
+      "total_stars": 788,
       "activity_30d": {
         "events_count": 41,
         "commits_count": 17,
@@ -114,9 +114,9 @@
       "public_repos": 43,
       "total_stars": 445,
       "activity_30d": {
-        "events_count": 98,
-        "commits_count": 46,
-        "pushes_count": 46
+        "events_count": 27,
+        "commits_count": 18,
+        "pushes_count": 18
       },
       "featured_repos": [
         "amiralibg/Doran",
@@ -129,13 +129,13 @@
       "name_fa": "محمد مهدی مرتضوی",
       "role_fa": "کاتلین، وایرگارد و فلاتر",
       "avatar_url": "https://avatars.githubusercontent.com/u/127998145?v=4",
-      "followers": 72,
+      "followers": 73,
       "public_repos": 14,
-      "total_stars": 427,
+      "total_stars": 430,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 62,
-        "pushes_count": 62
+        "commits_count": 41,
+        "pushes_count": 41
       },
       "featured_repos": [
         "Mahdi-mortazavi/relay",
@@ -149,13 +149,13 @@
       "name_fa": "تایماز اکبری",
       "role_fa": "فرانت‌اند، کامپوننت‌های فارسی و ناوبری",
       "avatar_url": "https://avatars.githubusercontent.com/u/71381670?v=4",
-      "followers": 66,
+      "followers": 68,
       "public_repos": 4,
       "total_stars": 159,
       "activity_30d": {
-        "events_count": 20,
-        "commits_count": 3,
-        "pushes_count": 3
+        "events_count": 24,
+        "commits_count": 4,
+        "pushes_count": 4
       },
       "featured_repos": [
         "taymakz/tehgo"
@@ -171,9 +171,9 @@
       "public_repos": 13,
       "total_stars": 150,
       "activity_30d": {
-        "events_count": 50,
-        "commits_count": 30,
-        "pushes_count": 30
+        "events_count": 49,
+        "commits_count": 29,
+        "pushes_count": 29
       },
       "featured_repos": [
         "bllackbull/Songbird"
@@ -187,11 +187,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/91134550?v=4",
       "followers": 21,
       "public_repos": 19,
-      "total_stars": 48,
+      "total_stars": 49,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 55,
-        "pushes_count": 55
+        "commits_count": 59,
+        "pushes_count": 59
       },
       "featured_repos": [
         "aliinreallife/metto"
@@ -207,7 +207,7 @@
       "public_repos": 37,
       "total_stars": 59,
       "activity_30d": {
-        "events_count": 55,
+        "events_count": 50,
         "commits_count": 30,
         "pushes_count": 30
       },
