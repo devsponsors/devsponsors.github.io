@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-30T05:10:49.158999+00:00",
+  "updated_at": "2026-12-31T05:14:41.655320+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
       "name_fa": "متین سنپای (Matin SenPai)",
       "role_fa": "توسعه ابزارهای شبکه، Go & Rust",
       "avatar_url": "https://avatars.githubusercontent.com/u/99926753?v=4",
-      "followers": 1941,
+      "followers": 1946,
       "public_repos": 9,
-      "total_stars": 4329,
+      "total_stars": 4355,
       "activity_30d": {
         "events_count": 78,
         "commits_count": 17,
@@ -25,13 +25,13 @@
       "name_fa": "ریک سانچز (Rick Sanchez)",
       "role_fa": "معمار ایجنت‌های خودمختار & اکوسیستم متن‌باز",
       "avatar_url": "https://avatars.githubusercontent.com/u/101627789?v=4",
-      "followers": 467,
-      "public_repos": 365,
+      "followers": 468,
+      "public_repos": 366,
       "total_stars": 550,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 41,
-        "pushes_count": 41
+        "commits_count": 42,
+        "pushes_count": 42
       },
       "featured_repos": [
         "FreeMovieIR/freemovieir.github.io",
@@ -49,13 +49,13 @@
       "name_fa": "محمد مهدی عزیزی (TheGreatAzizi)",
       "role_fa": "زیرساخت ابری، لینوکس و سلف‌هاستد",
       "avatar_url": "https://avatars.githubusercontent.com/u/121211931?v=4",
-      "followers": 426,
+      "followers": 427,
       "public_repos": 31,
-      "total_stars": 1295,
+      "total_stars": 1299,
       "activity_30d": {
         "events_count": 98,
-        "commits_count": 38,
-        "pushes_count": 38
+        "commits_count": 37,
+        "pushes_count": 37
       },
       "featured_repos": [
         "TheGreatAzizi/Secure-Pastebin-Self-Hosted",
@@ -70,11 +70,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/284843906?v=4",
       "followers": 166,
       "public_repos": 12,
-      "total_stars": 788,
+      "total_stars": 789,
       "activity_30d": {
-        "events_count": 41,
-        "commits_count": 17,
-        "pushes_count": 17
+        "events_count": 47,
+        "commits_count": 18,
+        "pushes_count": 18
       },
       "featured_repos": [
         "ZethRise/SpoofGUI",
@@ -90,10 +90,10 @@
       "role_fa": "آموزش تخصصی گیت و Golang",
       "avatar_url": "https://avatars.githubusercontent.com/u/8832241?v=4",
       "followers": 77,
-      "public_repos": 10,
+      "public_repos": 8,
       "total_stars": 219,
       "activity_30d": {
-        "events_count": 4,
+        "events_count": 5,
         "commits_count": 0,
         "pushes_count": 0
       },
@@ -112,11 +112,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/43336552?v=4",
       "followers": 77,
       "public_repos": 43,
-      "total_stars": 445,
+      "total_stars": 444,
       "activity_30d": {
-        "events_count": 27,
-        "commits_count": 18,
-        "pushes_count": 18
+        "events_count": 34,
+        "commits_count": 20,
+        "pushes_count": 20
       },
       "featured_repos": [
         "amiralibg/Doran",
@@ -131,11 +131,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/127998145?v=4",
       "followers": 73,
       "public_repos": 14,
-      "total_stars": 430,
+      "total_stars": 431,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 41,
-        "pushes_count": 41
+        "commits_count": 21,
+        "pushes_count": 21
       },
       "featured_repos": [
         "Mahdi-mortazavi/relay",
@@ -171,9 +171,9 @@
       "public_repos": 13,
       "total_stars": 150,
       "activity_30d": {
-        "events_count": 49,
-        "commits_count": 29,
-        "pushes_count": 29
+        "events_count": 41,
+        "commits_count": 28,
+        "pushes_count": 28
       },
       "featured_repos": [
         "bllackbull/Songbird"
@@ -189,9 +189,9 @@
       "public_repos": 19,
       "total_stars": 49,
       "activity_30d": {
-        "events_count": 100,
-        "commits_count": 59,
-        "pushes_count": 59
+        "events_count": 98,
+        "commits_count": 66,
+        "pushes_count": 66
       },
       "featured_repos": [
         "aliinreallife/metto"
@@ -207,7 +207,7 @@
       "public_repos": 37,
       "total_stars": 59,
       "activity_30d": {
-        "events_count": 50,
+        "events_count": 49,
         "commits_count": 30,
         "pushes_count": 30
       },
