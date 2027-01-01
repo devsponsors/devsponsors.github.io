@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-31T05:14:41.655320+00:00",
+  "updated_at": "2027-01-01T05:38:32.346366+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
       "name_fa": "متین سنپای (Matin SenPai)",
       "role_fa": "توسعه ابزارهای شبکه، Go & Rust",
       "avatar_url": "https://avatars.githubusercontent.com/u/99926753?v=4",
-      "followers": 1946,
-      "public_repos": 9,
-      "total_stars": 4355,
+      "followers": 1951,
+      "public_repos": 10,
+      "total_stars": 4370,
       "activity_30d": {
-        "events_count": 78,
+        "events_count": 80,
         "commits_count": 17,
         "pushes_count": 17
       },
@@ -25,13 +25,13 @@
       "name_fa": "ریک سانچز (Rick Sanchez)",
       "role_fa": "معمار ایجنت‌های خودمختار & اکوسیستم متن‌باز",
       "avatar_url": "https://avatars.githubusercontent.com/u/101627789?v=4",
-      "followers": 468,
-      "public_repos": 366,
+      "followers": 471,
+      "public_repos": 367,
       "total_stars": 550,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 42,
-        "pushes_count": 42
+        "commits_count": 57,
+        "pushes_count": 57
       },
       "featured_repos": [
         "FreeMovieIR/freemovieir.github.io",
@@ -49,13 +49,13 @@
       "name_fa": "محمد مهدی عزیزی (TheGreatAzizi)",
       "role_fa": "زیرساخت ابری، لینوکس و سلف‌هاستد",
       "avatar_url": "https://avatars.githubusercontent.com/u/121211931?v=4",
-      "followers": 427,
-      "public_repos": 31,
-      "total_stars": 1299,
+      "followers": 428,
+      "public_repos": 32,
+      "total_stars": 1303,
       "activity_30d": {
         "events_count": 98,
-        "commits_count": 37,
-        "pushes_count": 37
+        "commits_count": 34,
+        "pushes_count": 34
       },
       "featured_repos": [
         "TheGreatAzizi/Secure-Pastebin-Self-Hosted",
@@ -72,9 +72,9 @@
       "public_repos": 12,
       "total_stars": 789,
       "activity_30d": {
-        "events_count": 47,
-        "commits_count": 18,
-        "pushes_count": 18
+        "events_count": 49,
+        "commits_count": 19,
+        "pushes_count": 19
       },
       "featured_repos": [
         "ZethRise/SpoofGUI",
@@ -91,11 +91,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/8832241?v=4",
       "followers": 77,
       "public_repos": 8,
-      "total_stars": 219,
+      "total_stars": 221,
       "activity_30d": {
-        "events_count": 5,
-        "commits_count": 0,
-        "pushes_count": 0
+        "events_count": 13,
+        "commits_count": 7,
+        "pushes_count": 7
       },
       "featured_repos": [
         "mrbardia72/Go-Interview-Questions-And-Answers",
@@ -112,11 +112,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/43336552?v=4",
       "followers": 77,
       "public_repos": 43,
-      "total_stars": 444,
+      "total_stars": 442,
       "activity_30d": {
-        "events_count": 34,
-        "commits_count": 20,
-        "pushes_count": 20
+        "events_count": 43,
+        "commits_count": 22,
+        "pushes_count": 22
       },
       "featured_repos": [
         "amiralibg/Doran",
@@ -129,13 +129,13 @@
       "name_fa": "محمد مهدی مرتضوی",
       "role_fa": "کاتلین، وایرگارد و فلاتر",
       "avatar_url": "https://avatars.githubusercontent.com/u/127998145?v=4",
-      "followers": 73,
+      "followers": 74,
       "public_repos": 14,
-      "total_stars": 431,
+      "total_stars": 432,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 21,
-        "pushes_count": 21
+        "commits_count": 14,
+        "pushes_count": 14
       },
       "featured_repos": [
         "Mahdi-mortazavi/relay",
@@ -151,9 +151,9 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/71381670?v=4",
       "followers": 68,
       "public_repos": 4,
-      "total_stars": 159,
+      "total_stars": 160,
       "activity_30d": {
-        "events_count": 24,
+        "events_count": 25,
         "commits_count": 4,
         "pushes_count": 4
       },
@@ -171,9 +171,9 @@
       "public_repos": 13,
       "total_stars": 150,
       "activity_30d": {
-        "events_count": 41,
-        "commits_count": 28,
-        "pushes_count": 28
+        "events_count": 67,
+        "commits_count": 29,
+        "pushes_count": 29
       },
       "featured_repos": [
         "bllackbull/Songbird"
@@ -189,9 +189,9 @@
       "public_repos": 19,
       "total_stars": 49,
       "activity_30d": {
-        "events_count": 98,
-        "commits_count": 66,
-        "pushes_count": 66
+        "events_count": 100,
+        "commits_count": 63,
+        "pushes_count": 63
       },
       "featured_repos": [
         "aliinreallife/metto"
@@ -207,9 +207,9 @@
       "public_repos": 37,
       "total_stars": 59,
       "activity_30d": {
-        "events_count": 49,
-        "commits_count": 30,
-        "pushes_count": 30
+        "events_count": 32,
+        "commits_count": 22,
+        "pushes_count": 22
       },
       "featured_repos": [],
       "rank": 11
