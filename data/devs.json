@@ -1,16 +1,16 @@
 {
-  "updated_at": "2027-01-01T05:38:32.346366+00:00",
+  "updated_at": "2027-01-02T05:01:11.333935+00:00",
   "developers": [
     {
       "username": "MatinSenPai",
       "name_fa": "متین سنپای (Matin SenPai)",
       "role_fa": "توسعه ابزارهای شبکه، Go & Rust",
       "avatar_url": "https://avatars.githubusercontent.com/u/99926753?v=4",
-      "followers": 1951,
+      "followers": 1960,
       "public_repos": 10,
-      "total_stars": 4370,
+      "total_stars": 4380,
       "activity_30d": {
-        "events_count": 80,
+        "events_count": 81,
         "commits_count": 17,
         "pushes_count": 17
       },
@@ -25,13 +25,13 @@
       "name_fa": "ریک سانچز (Rick Sanchez)",
       "role_fa": "معمار ایجنت‌های خودمختار & اکوسیستم متن‌باز",
       "avatar_url": "https://avatars.githubusercontent.com/u/101627789?v=4",
-      "followers": 471,
-      "public_repos": 367,
+      "followers": 476,
+      "public_repos": 370,
       "total_stars": 550,
       "activity_30d": {
         "events_count": 100,
-        "commits_count": 57,
-        "pushes_count": 57
+        "commits_count": 60,
+        "pushes_count": 60
       },
       "featured_repos": [
         "FreeMovieIR/freemovieir.github.io",
@@ -49,13 +49,13 @@
       "name_fa": "محمد مهدی عزیزی (TheGreatAzizi)",
       "role_fa": "زیرساخت ابری، لینوکس و سلف‌هاستد",
       "avatar_url": "https://avatars.githubusercontent.com/u/121211931?v=4",
-      "followers": 428,
+      "followers": 431,
       "public_repos": 32,
-      "total_stars": 1303,
+      "total_stars": 1304,
       "activity_30d": {
-        "events_count": 98,
-        "commits_count": 34,
-        "pushes_count": 34
+        "events_count": 99,
+        "commits_count": 33,
+        "pushes_count": 33
       },
       "featured_repos": [
         "TheGreatAzizi/Secure-Pastebin-Self-Hosted",
@@ -68,13 +68,13 @@
       "name_fa": "زث (Zeth)",
       "role_fa": "توسعه کلاینت‌های شبکه، Rust, C# & Kotlin",
       "avatar_url": "https://avatars.githubusercontent.com/u/284843906?v=4",
-      "followers": 166,
+      "followers": 167,
       "public_repos": 12,
-      "total_stars": 789,
+      "total_stars": 795,
       "activity_30d": {
-        "events_count": 49,
-        "commits_count": 19,
-        "pushes_count": 19
+        "events_count": 51,
+        "commits_count": 20,
+        "pushes_count": 20
       },
       "featured_repos": [
         "ZethRise/SpoofGUI",
@@ -85,17 +85,37 @@
       "rank": 4
     },
     {
+      "username": "Mahdi-mortazavi",
+      "name_fa": "محمد مهدی مرتضوی",
+      "role_fa": "کاتلین، وایرگارد و فلاتر",
+      "avatar_url": "https://avatars.githubusercontent.com/u/127998145?v=4",
+      "followers": 79,
+      "public_repos": 14,
+      "total_stars": 452,
+      "activity_30d": {
+        "events_count": 100,
+        "commits_count": 13,
+        "pushes_count": 13
+      },
+      "featured_repos": [
+        "Mahdi-mortazavi/relay",
+        "Mahdi-mortazavi/flow",
+        "Mahdi-mortazavi/sooda"
+      ],
+      "rank": 5
+    },
+    {
       "username": "mrbardia72",
       "name_fa": "بردیا کاظمی (Bardia Kazemi)",
       "role_fa": "آموزش تخصصی گیت و Golang",
       "avatar_url": "https://avatars.githubusercontent.com/u/8832241?v=4",
       "followers": 77,
       "public_repos": 8,
-      "total_stars": 221,
+      "total_stars": 222,
       "activity_30d": {
-        "events_count": 13,
-        "commits_count": 7,
-        "pushes_count": 7
+        "events_count": 16,
+        "commits_count": 10,
+        "pushes_count": 10
       },
       "featured_repos": [
         "mrbardia72/Go-Interview-Questions-And-Answers",
@@ -103,7 +123,7 @@
         "mrbardia72/db-Interview-Questions-and-Answers",
         "mrbardia72/git-Interview-Questions-And-Answers"
       ],
-      "rank": 5
+      "rank": 6
     },
     {
       "username": "amiralibg",
@@ -114,33 +134,13 @@
       "public_repos": 43,
       "total_stars": 442,
       "activity_30d": {
-        "events_count": 43,
-        "commits_count": 22,
-        "pushes_count": 22
+        "events_count": 59,
+        "commits_count": 27,
+        "pushes_count": 27
       },
       "featured_repos": [
         "amiralibg/Doran",
         "amiralibg/marky"
-      ],
-      "rank": 6
-    },
-    {
-      "username": "Mahdi-mortazavi",
-      "name_fa": "محمد مهدی مرتضوی",
-      "role_fa": "کاتلین، وایرگارد و فلاتر",
-      "avatar_url": "https://avatars.githubusercontent.com/u/127998145?v=4",
-      "followers": 74,
-      "public_repos": 14,
-      "total_stars": 432,
-      "activity_30d": {
-        "events_count": 100,
-        "commits_count": 14,
-        "pushes_count": 14
-      },
-      "featured_repos": [
-        "Mahdi-mortazavi/relay",
-        "Mahdi-mortazavi/flow",
-        "Mahdi-mortazavi/sooda"
       ],
       "rank": 7
     },
@@ -169,11 +169,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/112873489?v=4",
       "followers": 33,
       "public_repos": 13,
-      "total_stars": 150,
+      "total_stars": 153,
       "activity_30d": {
-        "events_count": 67,
-        "commits_count": 29,
-        "pushes_count": 29
+        "events_count": 71,
+        "commits_count": 33,
+        "pushes_count": 33
       },
       "featured_repos": [
         "bllackbull/Songbird"
